@@ -1,6 +1,6 @@
 cask "rowbridge" do
-  version "0.7.5"
-  sha256 "1a167a978093c2ed9d29d41fa80d7e370f66d6f144c4fba038209e522523676d"
+  version "0.8.0"
+  sha256 "2ab46414f3cc24572a31e6ba4698aab1cf8d8dc50ccd0c7beb1f8f58eb50d5d5"
 
   url "https://github.com/life2you/rowbridge/releases/download/v#{version}/RowBridge_#{version}_aarch64.dmg"
   name "RowBridge"
@@ -12,6 +12,7 @@ cask "rowbridge" do
   depends_on arch: :arm64
 
   app "RowBridge.app"
+  binary "#{appdir}/RowBridge.app/Contents/MacOS/rowbridge-mcp"
 
   postflight do
     system_command "xattr",
@@ -26,6 +27,8 @@ cask "rowbridge" do
 
     默认连接 localhost:3306。建议先用测试库验证：
       源 127.0.0.1:3307  目标 127.0.0.1:3308
+
+    已同时安装 MCP Server 命令 rowbridge-mcp（stdio），可在 Claude/Cursor/Antigravity 等 Agent 客户端中直接配置调用。
   EOS
 
   zap trash: [
