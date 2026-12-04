@@ -1,6 +1,6 @@
 cask "rowbridge" do
-  version "0.9.0"
-  sha256 "2f51ef8a3c27bb9336b0c646f54876df43e10af5da55cd50908e7c3b0269f46a"
+  version "0.10.0"
+  sha256 "9d5b095ac7d1abd1a453b9076aaf843fac1890cd049ce0d8b518247df8a6e57d"
 
   url "https://github.com/life2you/rowbridge/releases/download/v#{version}/RowBridge_#{version}_aarch64.dmg"
   name "RowBridge"
