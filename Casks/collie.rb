@@ -11,11 +11,9 @@ cask "collie" do
 
   app "Collie.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Collie.app"]
-    system_command "/usr/bin/codesign",
-                   args: ["--force", "--deep", "--sign", "-", "-i", "com.collie.desktop", "#{appdir}/Collie.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Collie.app"]
+    run "/usr/bin/codesign", args: ["--force", "--deep", "--sign", "-", "-i", "com.collie.desktop", "{{appdir}}/Collie.app"]
   end
 
   caveats <<~EOS
