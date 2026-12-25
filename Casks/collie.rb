@@ -17,8 +17,8 @@ cask "collie" do
   end
 
   caveats <<~EOS
-    1. 首次启动若提示缺少数据访问权限，按弹窗引导在「系统设置 → 隐私与安全性 → 完全磁盘访问权限」中添加 /Applications/Collie.app 并开启开关。
-    2. macOS 端自动获取本地企业微信密钥需使用 Mac App Store 版企业微信 5.x（官网 DMG 加固版受系统安全机制限制）。
+    1. 首次启动请按弹窗引导，在「系统设置 → 隐私与安全性 → 完全磁盘访问权限」中添加 /Applications/Collie.app 并开启开关。
+    2. macOS 端请使用 Mac App Store 版企业微信 5.x。
   EOS
 
   zap trash: [
